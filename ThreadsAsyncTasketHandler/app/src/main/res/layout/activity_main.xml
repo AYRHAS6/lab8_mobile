@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <TextView
+        android:id="@+id/txtViewStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status : ready"
+        android:textSize="15sp"
+        android:paddingBottom="11dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressionBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="101"
+        android:progress="0"
+        android:visibility="invisible"/>
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="121dp"
+        android:layout_height="121dp"
+        android:layout_marginTop="17dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="image"/>
+
+    <Button
+        android:id="@+id/boutLoadThread"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Load image (Thread)"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnCalculAsyn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Heavy calcul (AsyncTask)"
+        android:layout_marginTop="9dp"/>
+
+    <Button
+        android:id="@+id/btToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Display Toast"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
